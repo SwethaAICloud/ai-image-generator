@@ -1,0 +1,8 @@
+venv/
+data/
+__pycache__/
+*.pyc
+checkpoints/*.pt
+static/generated/*
+samples/
+.DS_Store
